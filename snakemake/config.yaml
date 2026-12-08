@@ -1,3 +1,0 @@
-fdr: [1e-4]
-#fdr: [1e-2,1e-3,1e-4]
-type: "batch" # "layer" or "batch"
